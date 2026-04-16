@@ -1,0 +1,22 @@
+body {
+  font-family: Arial;
+  margin: 0;
+  background: #f5f5f5;
+}
+
+h1, h2, h3 { margin: 10px; }
+:root {
+  --color-principal: #000;
+  --color-secundario: #fff;
+  --gris: #f5f5f5;
+}
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: var(--gris);
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+}
